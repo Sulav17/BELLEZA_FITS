@@ -37,6 +37,13 @@ def calculateTotal(items):
     return Total
 
 
+
+if __name__ == "__main__":
+    svc = user_service()
+    print(svc.GetUser(1))
+    print(calculateTotal([{"price": 10, "qty": 2}]))
+
+
 if __name__ == "__main__":
     svc = user_service()
     print(svc.GetUser(1))
