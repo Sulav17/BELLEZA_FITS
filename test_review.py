@@ -41,3 +41,5 @@ if __name__ == "__main__":
     svc = user_service()
     print(svc.GetUser(1))
     print(calculateTotal([{"price": 10, "qty": 2}]))
+
+//trying new commit review
