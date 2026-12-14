@@ -42,4 +42,5 @@ if __name__ == "__main__":
     print(svc.GetUser(1))
     print(calculateTotal([{"price": 10, "qty": 2}]))
 
-//trying new commit review
+#trying new commit review
+#checking the issue here ingit review. 
